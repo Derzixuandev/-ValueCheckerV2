@@ -1,0 +1,17 @@
+FRUITLY — CARA PASANG KE GITHUB PAGES
+
+1. Ekstrak ZIP ini.
+2. Buka repository GitHub blox-fruits-value.
+3. Pilih Add file > Upload files.
+4. Upload index.html, sw.js, manifest.webmanifest dan folder icons.
+5. Commit changes.
+6. Tunggu GitHub Pages selesai deploy, lalu buka URL website.
+
+PASANG DI HP:
+Buka website melalui Chrome Android > menu ⋮ > Tambahkan ke layar utama / Install app.
+
+CATATAN PENTING:
+- Calculator dan daftar buah sudah berfungsi di browser.
+- Value/demand di file ini adalah nilai awal contoh/estimasi komunitas dan harus diperbarui dari sumber komunitas sebelum dijadikan acuan trade.
+- Live Stock sengaja menampilkan status BELUM TERHUBUNG. Tidak ada API stock terverifikasi yang dikonfigurasi, jadi website tidak mengarang stock, countdown, atau status LIVE.
+- Untuk membuat Live Stock benar-benar realtime, perlu endpoint API yang aktif dan bisa diakses. Setelah endpoint didapat, integrasi bisa ditambahkan. GitHub Pages sendiri hanya hosting frontend; jika API perlu secret key/proxy, gunakan backend terpisah dan jangan taruh secret di JavaScript publik.
